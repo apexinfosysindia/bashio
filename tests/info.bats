@@ -25,7 +25,7 @@ INFO_JSON='{
   "timezone": "Europe/Amsterdam",
   "supported": true,
   "docker": "24.0.7",
-  "operating_system": "ApexOS OS",
+  "operating_system": "Lareton OS",
   "state": "running"
 }'
 
@@ -106,7 +106,7 @@ setup() {
 # bashio::info.apexos
 # ---------------------------------------------------------------------------
 
-@test "info.apexos extracts the ApexOS version" {
+@test "info.apexos extracts the Lareton version" {
     bashio::api.supervisor() { printf '%s' "${INFO_JSON}"; }
     run bashio::info.apexos
     [ "${status}" -eq 0 ]
@@ -313,7 +313,7 @@ i386" ]
     bashio::api.supervisor() { printf '%s' "${INFO_JSON}"; }
     run bashio::info.operating_system
     [ "${status}" -eq 0 ]
-    [ "${output}" = "ApexOS OS" ]
+    [ "${output}" = "Lareton OS" ]
 }
 
 @test "info.operating_system propagates an API failure" {

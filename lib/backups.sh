@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# ApexOS Community Add-ons: Bashio
-# Bashio is a bash function library for use with ApexOS apps.
+# Lareton Community Add-ons: Bashio
+# Bashio is a bash function library for use with Lareton apps.
 #
 # It contains a set of commonly used operations and can be used
 # to be included in app scripts to reduce code duplication across apps.
@@ -241,7 +241,7 @@ function bashio::backup.location() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns the version of ApexOS that was in use when the backup was
+# Returns the version of Lareton that was in use when the backup was
 # created.
 #
 # Arguments: $1 Backup slug
@@ -310,7 +310,7 @@ function bashio::backup.folders() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns if the ApexOS database file was excluded from this backup.
+# Returns if the Lareton database file was excluded from this backup.
 #
 # Arguments:
 #   $1 Backup slug

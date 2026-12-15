@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# ApexOS Community Add-ons: Bashio
-# Bashio is a bash function library for use with ApexOS apps.
+# Lareton Community Add-ons: Bashio
+# Bashio is a bash function library for use with Lareton apps.
 #
 # It contains a set of commonly used operations and can be used
 # to be included in app scripts to reduce code duplication across apps.
 # ==============================================================================
 
 # ------------------------------------------------------------------------------
-# Updates ApexOS to the latest version.
+# Updates Lareton to the latest version.
 #
 # Arguments:
 #   $1 Version to update to (optional)
@@ -28,7 +28,7 @@ function bashio::os.update() {
 }
 
 # ------------------------------------------------------------------------------
-# Load ApexOS host configuration from USB stick.
+# Load Lareton host configuration from USB stick.
 # ------------------------------------------------------------------------------
 function bashio::os.config_sync() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -36,8 +36,8 @@ function bashio::os.config_sync() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns a JSON object with generic ApexOS Operating System
-# (ApexOS) information.
+# Returns a JSON object with generic Lareton OS
+# (Lareton) information.
 #
 # Arguments:
 #   $1 Cache key to store results in (optional)
@@ -93,7 +93,7 @@ function bashio::os() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns the version of ApexOS.
+# Returns the version of Lareton.
 # ------------------------------------------------------------------------------
 function bashio::os.version() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -101,7 +101,7 @@ function bashio::os.version() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns the latest version of ApexOS.
+# Returns the latest version of Lareton.
 # ------------------------------------------------------------------------------
 function bashio::os.version_latest() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -117,7 +117,7 @@ function bashio::os.update_available() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns the board running ApexOS.
+# Returns the board running Lareton.
 # ------------------------------------------------------------------------------
 function bashio::os.board() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -133,7 +133,7 @@ function bashio::os.boot() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns a JSON object with the swap settings (ApexOS 15.0 or newer).
+# Returns a JSON object with the swap settings (Lareton 15.0 or newer).
 #
 # Arguments:
 #   $1 Cache key to store results in (optional)
@@ -189,7 +189,7 @@ function bashio::os.swap() {
 }
 
 # ------------------------------------------------------------------------------
-# Sets the swap settings (ApexOS 15.0 or newer).
+# Sets the swap settings (Lareton 15.0 or newer).
 #
 # Arguments:
 #   $1 Options object (JSON), with swap_size and/or swappiness
@@ -308,7 +308,7 @@ function bashio::os.boot_slot() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns a JSON object with the LED settings of a ApexOS Green board.
+# Returns a JSON object with the LED settings of a Lareton Green board.
 #
 # Arguments:
 #   $1 Cache key to store results in (optional)
@@ -364,7 +364,7 @@ function bashio::os.boards.green() {
 }
 
 # ------------------------------------------------------------------------------
-# Sets the LED settings of a ApexOS Green board.
+# Sets the LED settings of a Lareton Green board.
 #
 # Arguments:
 #   $1 Options object (JSON), with activity_led, power_led and/or
@@ -383,7 +383,7 @@ function bashio::os.boards.green.options() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns a JSON object with the LED settings of a ApexOS Yellow board.
+# Returns a JSON object with the LED settings of a Lareton Yellow board.
 #
 # Arguments:
 #   $1 Cache key to store results in (optional)
@@ -439,7 +439,7 @@ function bashio::os.boards.yellow() {
 }
 
 # ------------------------------------------------------------------------------
-# Sets the LED settings of a ApexOS Yellow board.
+# Sets the LED settings of a Lareton Yellow board.
 #
 # Arguments:
 #   $1 Options object (JSON), with disk_led, heartbeat_led and/or power_led

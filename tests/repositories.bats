@@ -211,11 +211,11 @@ setup() {
 
 @test "repository.maintainer returns the maintainer field" {
     bashio::api.supervisor() {
-        printf '%s' '{"slug":"core","maintainer":"ApexOS"}'
+        printf '%s' '{"slug":"core","maintainer":"Lareton Technologies"}'
     }
     run bashio::repository.maintainer "core"
     [ "${status}" -eq 0 ]
-    [ "${output}" = "ApexOS" ]
+    [ "${output}" = "Lareton Technologies" ]
 }
 
 @test "repository.name propagates an API failure" {

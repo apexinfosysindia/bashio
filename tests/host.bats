@@ -269,11 +269,11 @@ setup() {
 
 @test "host.operating_system returns the operating system" {
     bashio::api.supervisor() {
-        printf '%s' '{"operating_system":"ApexOS OS 12.0"}'
+        printf '%s' '{"operating_system":"Lareton OS 12.0"}'
     }
     run bashio::host.operating_system
     [ "${status}" -eq 0 ]
-    [ "${output}" = "ApexOS OS 12.0" ]
+    [ "${output}" = "Lareton OS 12.0" ]
 }
 
 @test "host.kernel returns the kernel" {

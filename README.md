@@ -1,4 +1,4 @@
-# ApexOS Community Add-ons: Bashio
+# Lareton Community Add-ons: Bashio
 
 [![GitHub Release][releases-shield]][releases]
 ![Project Stage][project-stage-shield]
@@ -18,7 +18,7 @@
 
 ## About
 
-Bashio is a bash function library for use with ApexOS apps.
+Bashio is a bash function library for use with Lareton apps.
 
 It bundles commonly used operations so apps can include it instead of
 duplicating code, making them easier to develop and maintain.
@@ -35,22 +35,22 @@ logic rather than boilerplate.
 
 ## Installation
 
-The library is installed in the ApexOS Community Add-ons base images and
-the official ApexOS base images.
+The library is installed in the Lareton Community Add-ons base images and
+the official Lareton base images.
 
 Currently available base images:
 
-- [ApexOS Community Add-ons Alpine Base Image][base-alpine]
-- [ApexOS Community Add-ons Alpine Python Base Image][base-alpine-python]
-- [ApexOS Community Add-ons Debian Base Image][base-debian]
-- [ApexOS Community Add-ons Ubuntu Base Image][base-ubuntu]
-- [Official ApexOS Alpine Docker Base Image][apexos-base]
-- [Official ApexOS Alpine Python Docker Base Image][apexos-base]
-- [Official ApexOS Debian Docker Base Image][apexos-base]
-- [Official ApexOS Raspbian Docker Base Image][apexos-base]
-- [Official ApexOS Ubuntu Docker Base Image][apexos-base]
+- [Lareton Community Add-ons Alpine Base Image][base-alpine]
+- [Lareton Community Add-ons Alpine Python Base Image][base-alpine-python]
+- [Lareton Community Add-ons Debian Base Image][base-debian]
+- [Lareton Community Add-ons Ubuntu Base Image][base-ubuntu]
+- [Official Lareton Alpine Docker Base Image][apexos-base]
+- [Official Lareton Alpine Python Docker Base Image][apexos-base]
+- [Official Lareton Debian Docker Base Image][apexos-base]
+- [Official Lareton Raspbian Docker Base Image][apexos-base]
+- [Official Lareton Ubuntu Docker Base Image][apexos-base]
 
-Using those images as the base for your ApexOS app will provide this
+Using those images as the base for your Lareton app will provide this
 function library out of the box. Our base images are updated frequently and
 provide the minimal needed base image for a great app.
 
@@ -96,7 +96,7 @@ available in the [`lib`](lib) folder. Each module has its own file, and each
 function has been documented inside the codebase.
 
 Furthermore, Bashio is used by the
-[ApexOS Community Add-ons project][repository], those apps will be
+[Lareton Community Add-ons project][repository], those apps will be
 a great resource of practical examples.
 
 ### Deprecation: `addon` renamed to `app`
@@ -134,7 +134,7 @@ Got questions?
 
 You have several options to get them answered:
 
-- The [ApexOS Community Add-ons Discord chat server][discord] for app
+- The [Lareton Community Add-ons Discord chat server][discord] for app
   support and feature requests.
 - You could also [open an issue here][issue] GitHub.
 

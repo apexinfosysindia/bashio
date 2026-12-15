@@ -1,6 +1,6 @@
 #!/usr/bin/env bats
 # ==============================================================================
-# Tests for lib/auth.sh (ApexOS Supervisor auth backend).
+# Tests for lib/auth.sh (Lareton Supervisor auth backend).
 #
 # The Supervisor API boundary is stubbed via a `bashio::api.supervisor` bash
 # function so no real HTTP requests are made. It records its arguments to a
@@ -26,7 +26,7 @@ setup() {
 }
 
 # ---------------------------------------------------------------------------
-# bashio::auth - authenticate a ApexOS user
+# bashio::auth - authenticate a Lareton user
 # ---------------------------------------------------------------------------
 
 @test "auth posts the credentials to /auth as JSON" {

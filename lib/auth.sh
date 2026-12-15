@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# ApexOS Community Add-ons: Bashio
-# Bashio is a bash function library for use with ApexOS apps.
+# Lareton Community Add-ons: Bashio
+# Bashio is a bash function library for use with Lareton apps.
 #
 # It contains a set of commonly used operations and can be used
 # to be included in app scripts to reduce code duplication across apps.
 # ==============================================================================
 
 # ------------------------------------------------------------------------------
-# Authenticates a ApexOS user against the Supervisor auth backend.
+# Authenticates a Lareton user against the Supervisor auth backend.
 #
 # The Supervisor signals the outcome via the HTTP status: a valid set of
 # credentials returns 200, while invalid credentials return 401. That maps
@@ -20,8 +20,8 @@
 # of the process list and the trace log.
 #
 # Arguments:
-#   $1 Username of the ApexOS user
-#   $2 Password of the ApexOS user
+#   $1 Username of the Lareton user
+#   $2 Password of the Lareton user
 # ------------------------------------------------------------------------------
 function bashio::auth() {
     local username=${1}
@@ -41,7 +41,7 @@ function bashio::auth() {
 }
 
 # ------------------------------------------------------------------------------
-# Lists the ApexOS users known to the Supervisor auth backend.
+# Lists the Lareton users known to the Supervisor auth backend.
 # ------------------------------------------------------------------------------
 function bashio::auth.list() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -49,15 +49,15 @@ function bashio::auth.list() {
 }
 
 # ------------------------------------------------------------------------------
-# Resets the password of a ApexOS user.
+# Resets the password of a Lareton user.
 #
 # The password is never logged: a placeholder is traced instead and the
 # request body is routed through api.supervisor, which keeps POST bodies out
 # of the process list and the trace log.
 #
 # Arguments:
-#   $1 Username of the ApexOS user
-#   $2 New password for the ApexOS user
+#   $1 Username of the Lareton user
+#   $2 New password for the Lareton user
 # ------------------------------------------------------------------------------
 function bashio::auth.reset() {
     local username=${1}
