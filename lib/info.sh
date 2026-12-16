@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# ApexOS Community Add-ons: Bashio
-# Bashio is a bash function library for use with ApexOS apps.
+# Lareton Community Add-ons: Bashio
+# Bashio is a bash function library for use with Lareton apps.
 #
 # It contains a set of commonly used operations and can be used
 # to be included in app scripts to reduce code duplication across apps.
@@ -64,7 +64,7 @@ function bashio::info() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns the ApexOS Supervisor version used.
+# Returns the Lareton Supervisor version used.
 # ------------------------------------------------------------------------------
 function bashio::info.supervisor() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -72,7 +72,7 @@ function bashio::info.supervisor() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns the ApexOS version used.
+# Returns the Lareton version used.
 # ------------------------------------------------------------------------------
 function bashio::info.apexos() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -168,7 +168,7 @@ function bashio::info.operating_system() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns the current state of ApexOS Supervisor
+# Returns the current state of Lareton Supervisor
 # ------------------------------------------------------------------------------
 function bashio::info.state() {
     bashio::log.trace "${FUNCNAME[0]}"

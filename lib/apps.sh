@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# ApexOS Community Add-ons: Bashio
-# Bashio is a bash function library for use with ApexOS apps.
+# Lareton Community Add-ons: Bashio
+# Bashio is a bash function library for use with Lareton apps.
 #
 # It contains a set of commonly used operations and can be used
 # to be included in app scripts to reduce code duplication across apps.
@@ -974,7 +974,7 @@ function bashio::app.apexos_role() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns the minimal required ApexOS version needed by this app.
+# Returns the minimal required Lareton version needed by this app.
 #
 # Arguments:
 #   $1 App slug (optional, default: self)
@@ -986,7 +986,7 @@ function bashio::app.apexos() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns whether or not this app can access the ApexOS API.
+# Returns whether or not this app can access the Lareton API.
 #
 # Arguments:
 #   $1 App slug (optional, default: self)

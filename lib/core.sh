@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# ApexOS Community Add-ons: Bashio
-# Bashio is a bash function library for use with ApexOS apps.
+# Lareton Community Add-ons: Bashio
+# Bashio is a bash function library for use with Lareton apps.
 #
 # It contains a set of commonly used operations and can be used
 # to be included in app scripts to reduce code duplication across apps.
 # ==============================================================================
 
 # ------------------------------------------------------------------------------
-# Starts ApexOS.
+# Starts Lareton.
 # ------------------------------------------------------------------------------
 function bashio::core.start() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -16,7 +16,7 @@ function bashio::core.start() {
 }
 
 # ------------------------------------------------------------------------------
-# Stops ApexOS.
+# Stops Lareton.
 # ------------------------------------------------------------------------------
 function bashio::core.stop() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -24,7 +24,7 @@ function bashio::core.stop() {
 }
 
 # ------------------------------------------------------------------------------
-# Restarts ApexOS.
+# Restarts Lareton.
 # ------------------------------------------------------------------------------
 function bashio::core.restart() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -32,7 +32,7 @@ function bashio::core.restart() {
 }
 
 # ------------------------------------------------------------------------------
-# Rebuild ApexOS.
+# Rebuild Lareton.
 # ------------------------------------------------------------------------------
 function bashio::core.rebuild() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -40,7 +40,7 @@ function bashio::core.rebuild() {
 }
 
 # ------------------------------------------------------------------------------
-# Updates ApexOS to the latest version.
+# Updates Lareton to the latest version.
 #
 # Arguments:
 #   $1 Version to update to (optional)
@@ -60,7 +60,7 @@ function bashio::core.update() {
 }
 
 # ------------------------------------------------------------------------------
-# Checks/validates your ApexOS configuration.
+# Checks/validates your Lareton configuration.
 # ------------------------------------------------------------------------------
 function bashio::core.check() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -68,7 +68,7 @@ function bashio::core.check() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns the logs created by ApexOS.
+# Returns the logs created by Lareton.
 # ------------------------------------------------------------------------------
 function bashio::core.logs() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -76,7 +76,7 @@ function bashio::core.logs() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns a JSON object with generic ApexOS information.
+# Returns a JSON object with generic Lareton information.
 #
 # Arguments:
 #   $1 Cache key to store results in (optional)
@@ -132,7 +132,7 @@ function bashio::core() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns the version of ApexOS.
+# Returns the version of Lareton.
 # ------------------------------------------------------------------------------
 function bashio::core.version() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -140,7 +140,7 @@ function bashio::core.version() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns the latest version of ApexOS.
+# Returns the latest version of Lareton.
 # ------------------------------------------------------------------------------
 function bashio::core.version_latest() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -148,7 +148,7 @@ function bashio::core.version_latest() {
 }
 
 # ------------------------------------------------------------------------------
-# Checks if there is an update available for ApexOS.
+# Checks if there is an update available for Lareton.
 # ------------------------------------------------------------------------------
 function bashio::core.update_available() {
     bashio::log.trace "${FUNCNAME[0]}" "$@"
@@ -156,7 +156,7 @@ function bashio::core.update_available() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns the arch of ApexOS.
+# Returns the arch of Lareton.
 # ------------------------------------------------------------------------------
 function bashio::core.arch() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -164,7 +164,7 @@ function bashio::core.arch() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns the machine info running ApexOS.
+# Returns the machine info running Lareton.
 # ------------------------------------------------------------------------------
 function bashio::core.machine() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -172,7 +172,7 @@ function bashio::core.machine() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns the Docker image of ApexOS.
+# Returns the Docker image of Lareton.
 #
 # Arguments:
 #   $1 Image to set (optional).
@@ -192,7 +192,7 @@ function bashio::core.image() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns whether or not a custom version of ApexOS is installed.
+# Returns whether or not a custom version of Lareton is installed.
 # ------------------------------------------------------------------------------
 function bashio::core.custom() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -200,7 +200,7 @@ function bashio::core.custom() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns whether or not ApexOS starts at device boot.
+# Returns whether or not Lareton starts at device boot.
 # ------------------------------------------------------------------------------
 function bashio::core.boot() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -208,7 +208,7 @@ function bashio::core.boot() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns the port number on which ApexOS is running.
+# Returns the port number on which Lareton is running.
 # ------------------------------------------------------------------------------
 function bashio::core.port() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -216,7 +216,7 @@ function bashio::core.port() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns whether or not ApexOS is running on SSL.
+# Returns whether or not Lareton is running on SSL.
 # ------------------------------------------------------------------------------
 function bashio::core.ssl() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -224,7 +224,7 @@ function bashio::core.ssl() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns or sets whether or not ApexOS is monitored by Watchdog.
+# Returns or sets whether or not Lareton is monitored by Watchdog.
 #
 # Arguments:
 #   $1 True to enable watchdog, false otherwise (optional).
@@ -248,7 +248,7 @@ function bashio::core.watchdog() {
 }
 
 # ------------------------------------------------------------------------------
-# List all available stats about ApexOS.
+# List all available stats about Lareton.
 #
 # Arguments:
 #   $1 Cache key to store results in (optional)
@@ -304,7 +304,7 @@ function bashio::core.stats() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns CPU usage from ApexOS.
+# Returns CPU usage from Lareton.
 # ------------------------------------------------------------------------------
 function bashio::core.cpu_percent() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -312,7 +312,7 @@ function bashio::core.cpu_percent() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns memory usage from ApexOS.
+# Returns memory usage from Lareton.
 # ------------------------------------------------------------------------------
 function bashio::core.memory_usage() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -322,7 +322,7 @@ function bashio::core.memory_usage() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns memory limit from ApexOS.
+# Returns memory limit from Lareton.
 # ------------------------------------------------------------------------------
 function bashio::core.memory_limit() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -332,7 +332,7 @@ function bashio::core.memory_limit() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns memory usage in percent from ApexOS.
+# Returns memory usage in percent from Lareton.
 # ------------------------------------------------------------------------------
 function bashio::core.memory_percent() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -342,7 +342,7 @@ function bashio::core.memory_percent() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns outgoing network usage from ApexOS.
+# Returns outgoing network usage from Lareton.
 # ------------------------------------------------------------------------------
 function bashio::core.network_tx() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -350,7 +350,7 @@ function bashio::core.network_tx() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns incoming network usage from ApexOS.
+# Returns incoming network usage from Lareton.
 # ------------------------------------------------------------------------------
 function bashio::core.network_rx() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -358,7 +358,7 @@ function bashio::core.network_rx() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns disk read usage from ApexOS.
+# Returns disk read usage from Lareton.
 # ------------------------------------------------------------------------------
 function bashio::core.blk_read() {
     bashio::log.trace "${FUNCNAME[0]}"
@@ -366,7 +366,7 @@ function bashio::core.blk_read() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns disk write usage from ApexOS.
+# Returns disk write usage from Lareton.
 # ------------------------------------------------------------------------------
 function bashio::core.blk_write() {
     bashio::log.trace "${FUNCNAME[0]}"

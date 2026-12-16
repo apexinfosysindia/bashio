@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# ApexOS Community Add-ons: Bashio
+# Lareton Community Add-ons: Bashio
 # Test helper: loads the bashio library so its functions are available to tests.
 # ==============================================================================
 

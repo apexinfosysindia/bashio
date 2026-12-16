@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# ApexOS Community Add-ons: Bashio
-# Bashio is a bash function library for use with ApexOS apps.
+# Lareton Community Add-ons: Bashio
+# Bashio is a bash function library for use with Lareton apps.
 #
 # It contains a set of commonly used operations and can be used
 # to be included in app scripts to reduce code duplication across apps.
@@ -128,7 +128,7 @@ function bashio::dns() {
 }
 
 # ------------------------------------------------------------------------------
-# Returns the ApexOS DNS host.
+# Returns the Lareton DNS host.
 # ------------------------------------------------------------------------------
 function bashio::dns.host() {
     bashio::log.trace "${FUNCNAME[0]}"
